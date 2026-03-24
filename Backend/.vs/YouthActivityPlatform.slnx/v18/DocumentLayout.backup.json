@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\fakeauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\fakeauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|c:\\users\\a_lig_ator\\.nuget\\packages\\volo.abp.account.web.identityserver\\8.0.0\\contentfiles\\any\\net8.0\\volo.abp.account.web.identityserver.abppkg.analyze.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\dtos\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\dtos\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\models\\participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\models\\participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\dtos\\event\\createeventrequestcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\dtos\\event\\createeventrequestcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\youthactivityplatform.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\youthactivityplatform.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\services\\inspectorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\services\\inspectorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\dtos\\profiile\\userprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\dtos\\profiile\\userprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|d:\\a_lig_ator\\test_asp_net\\youthactivityplatform\\youthactivityplatform\\migrations\\20260323192058_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F91B8B-640D-A822-EC7D-13462FE05124}|YouthActivityPlatform\\YouthActivityPlatform.csproj|solutionrelative:youthactivityplatform\\migrations\\20260323192058_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FakeAuthenticationHandler.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\FakeAuthenticationHandler.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\FakeAuthenticationHandler.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\FakeAuthenticationHandler.cs*",
+              "RelativeToolTip": "YouthActivityPlatform\\FakeAuthenticationHandler.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T07:08:10.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Volo.Abp.Account.Web.IdentityServer.abppkg.analyze.json",
+              "DocumentMoniker": "C:\\Users\\a_lig_ator\\.nuget\\packages\\volo.abp.account.web.identityserver\\8.0.0\\contentFiles\\any\\net8.0\\Volo.Abp.Account.Web.IdentityServer.abppkg.analyze.json",
+              "ToolTip": "C:\\Users\\a_lig_ator\\.nuget\\packages\\volo.abp.account.web.identityserver\\8.0.0\\contentFiles\\any\\net8.0\\Volo.Abp.Account.Web.IdentityServer.abppkg.analyze.json [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-24T07:02:12.847Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Program.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\Program.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Program.cs*",
+              "RelativeToolTip": "YouthActivityPlatform\\Program.cs*",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAE0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T07:02:07.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\DTOs\\Auth\\RegisterRequest.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\DTOs\\Auth\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:08:19.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\DTOs\\Auth\\LoginRequest.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\DTOs\\Auth\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:08:18.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\DTOs\\Auth\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\DTOs\\Auth\\AuthResponse.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\DTOs\\Auth\\AuthResponse.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\DTOs\\Auth\\AuthResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:08:16.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Participant.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Models\\Participant.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\Models\\Participant.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Models\\Participant.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\Models\\Participant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T03:25:38.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateEventRequestcs.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\DTOs\\Event\\CreateEventRequestcs.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\DTOs\\Event\\CreateEventRequestcs.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\DTOs\\Event\\CreateEventRequestcs.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\DTOs\\Event\\CreateEventRequestcs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T03:25:33.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\Controllers\\ProfileController.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T03:21:14.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260323192058_InitialCreate.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Migrations\\20260323192058_InitialCreate.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\Migrations\\20260323192058_InitialCreate.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Migrations\\20260323192058_InitialCreate.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\Migrations\\20260323192058_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T19:20:58.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T18:37:09.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\appsettings.json",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\appsettings.json",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\appsettings.json",
+              "RelativeToolTip": "YouthActivityPlatform\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-23T18:22:44.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ReviewsController.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Controllers\\ReviewsController.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\Controllers\\ReviewsController.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Controllers\\ReviewsController.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\Controllers\\ReviewsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T18:21:56.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\Services\\AuthService.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Services\\AuthService.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwCEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T18:19:44.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InspectorService.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Services\\InspectorService.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\Services\\InspectorService.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Services\\InspectorService.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\Services\\InspectorService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAUwFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T18:17:20.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\Services\\IAuthService.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Services\\IAuthService.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T18:09:12.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserProfileDto.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\DTOs\\Profiile\\UserProfileDto.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\DTOs\\Profiile\\UserProfileDto.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\DTOs\\Profiile\\UserProfileDto.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\DTOs\\Profiile\\UserProfileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T18:03:53.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Event.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\Models\\Event.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Models\\Event.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\Models\\Event.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T17:58:48.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Models\\User.cs",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\Models\\User.cs",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\Models\\User.cs",
+              "RelativeToolTip": "YouthActivityPlatform\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T17:58:42.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "YouthActivityPlatform.csproj",
+              "DocumentMoniker": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\YouthActivityPlatform.csproj",
+              "RelativeDocumentMoniker": "YouthActivityPlatform\\YouthActivityPlatform.csproj",
+              "ToolTip": "D:\\a_lig_ator\\test_asp_net\\YouthActivityPlatform\\YouthActivityPlatform\\YouthActivityPlatform.csproj",
+              "RelativeToolTip": "YouthActivityPlatform\\YouthActivityPlatform.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-23T17:50:40.003Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
